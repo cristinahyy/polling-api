@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+staticfiles/
+.idea/
+
+# Local working material, not part of the submission
+docs/
+CLAUDE.md
+.claude/

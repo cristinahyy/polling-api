@@ -1,0 +1,207 @@
+[
+{
+  "model": "accounts.customuser",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$AgKIZkQ9f4TsXzJ2t7iWFr$1Y9PoSVmloDn3YYq+3T+6rnejHsRDik5rPWpKVaBmsE=",
+    "last_login": "2026-07-09T11:00:34.490Z",
+    "is_superuser": true,
+    "username": "admin_demo",
+    "first_name": "",
+    "last_name": "",
+    "email": "admin_demo@example.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-07-07T11:23:24.805Z",
+    "bio": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$oPEbg4TO2z0TDQrEKDY4FQ$06OE9izqnYS9M6kiKul7Of59ivwa80oyfDvC6hfjNtI=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "user_demo",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-07-09T11:05:32.145Z",
+    "bio": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 3,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$TFvLU3roLjvIFUniv2cm8w$XzKCCm2LlxLsoGQHQhSNztpvPTJdgJURvwysndVspWM=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "user_demo2",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-07-09T11:05:33.297Z",
+    "bio": "",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.customuser",
+  "pk": 4,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$KvjfEjDhCWcw8Yz3RJNG5q$4by1DvhG/Fajru7Hz00M01MVIP21zOmzzEif8tnl8kg=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "manager_demo",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-07-09T11:05:34.170Z",
+    "bio": "",
+    "groups": [
+      1
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "polls.poll",
+  "pk": 1,
+  "fields": {
+    "question": "Qual è il miglior linguaggio per il back-end?",
+    "description": "Sondaggio demo sui linguaggi.",
+    "owner": 2,
+    "is_closed": false,
+    "created_at": "2026-07-09T11:05:35.182Z"
+  }
+},
+{
+  "model": "polls.poll",
+  "pk": 2,
+  "fields": {
+    "question": "Django o Flask?",
+    "description": "",
+    "owner": 3,
+    "is_closed": true,
+    "created_at": "2026-07-09T11:05:35.868Z"
+  }
+},
+{
+  "model": "polls.poll",
+  "pk": 3,
+  "fields": {
+    "question": "Meglio SQLite o PostgreSQL per un progetto demo?",
+    "description": "",
+    "owner": 2,
+    "is_closed": false,
+    "created_at": "2026-07-09T11:05:36.367Z"
+  }
+},
+{
+  "model": "polls.choice",
+  "pk": 1,
+  "fields": {
+    "poll": 1,
+    "text": "Python"
+  }
+},
+{
+  "model": "polls.choice",
+  "pk": 2,
+  "fields": {
+    "poll": 1,
+    "text": "JavaScript"
+  }
+},
+{
+  "model": "polls.choice",
+  "pk": 3,
+  "fields": {
+    "poll": 1,
+    "text": "Go"
+  }
+},
+{
+  "model": "polls.choice",
+  "pk": 4,
+  "fields": {
+    "poll": 2,
+    "text": "Django"
+  }
+},
+{
+  "model": "polls.choice",
+  "pk": 5,
+  "fields": {
+    "poll": 2,
+    "text": "Flask"
+  }
+},
+{
+  "model": "polls.choice",
+  "pk": 6,
+  "fields": {
+    "poll": 3,
+    "text": "SQLite"
+  }
+},
+{
+  "model": "polls.choice",
+  "pk": 7,
+  "fields": {
+    "poll": 3,
+    "text": "PostgreSQL"
+  }
+},
+{
+  "model": "polls.vote",
+  "pk": 1,
+  "fields": {
+    "user": 3,
+    "poll": 1,
+    "choice": 1,
+    "created_at": "2026-07-09T11:05:35.648Z"
+  }
+},
+{
+  "model": "polls.vote",
+  "pk": 2,
+  "fields": {
+    "user": 4,
+    "poll": 1,
+    "choice": 2,
+    "created_at": "2026-07-09T11:05:35.756Z"
+  }
+},
+{
+  "model": "polls.vote",
+  "pk": 3,
+  "fields": {
+    "user": 2,
+    "poll": 2,
+    "choice": 4,
+    "created_at": "2026-07-09T11:05:36.244Z"
+  }
+},
+{
+  "model": "auth.group",
+  "pk": 1,
+  "fields": {
+    "name": "manager",
+    "permissions": []
+  }
+}
+]

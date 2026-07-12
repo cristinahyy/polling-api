@@ -1,0 +1,2 @@
+# build.sh runs under bash on Linux (Render): keep LF line endings
+build.sh text eol=lf
